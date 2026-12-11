@@ -1,0 +1,20 @@
+PDF Cutter – verwendete Bibliotheken
+=========================================
+
+PDFBox-Android 2.0.27.0 (com.tom-roush:pdfbox-android)
+  Android-Portierung von Apache PDFBox. Apache License, Version 2.0.
+  Copyright The Apache Software Foundation und Mitwirkende.
+  https://github.com/TomRoush/PdfBox-Android  ·  https://pdfbox.apache.org/
+
+Bouncy Castle (bcprov/bcpkix/bcutil jdk15to18 1.72) – von PDFBox-Android für verschlüsselte PDFs
+  Bouncy Castle Licence (MIT-ähnlich). Copyright (c) 2000-2022 The Legion of the Bouncy Castle Inc.
+  https://www.bouncycastle.org/licence.html
+
+AndroidX / Jetpack Compose / Kotlin / kotlinx.coroutines
+  Apache License, Version 2.0. Copyright The Android Open Source Project, JetBrains s.r.o.
+
+Material Design Icons (einzelne Symbole als Vektorgrafiken)
+  Apache License, Version 2.0. Copyright Google LLC.
+GitHub Octicons „markdown“ – MIT License. Copyright GitHub Inc.
+
+Der vollständige Text der Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0

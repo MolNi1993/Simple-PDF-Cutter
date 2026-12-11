@@ -1,0 +1,16 @@
+# Build und IDE
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signierschlüssel – nie veröffentlichen
+signing/
+*.jks
+*.keystore
+*.p12
